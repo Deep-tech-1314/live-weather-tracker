@@ -1,0 +1,94 @@
+/* ──────────────────────────────────────────────
+   SkyGlow – Global Premium Stylesheet
+   Modern · Minimal · Glassmorphic
+   ────────────────────────────────────────────── */
+
+QMainWindow {
+    background: transparent;
+}
+
+/* ── Status Bar ── */
+QStatusBar {
+    background: rgba(15, 23, 42, 0.5);
+    color: #64748b;
+    font-family: 'Outfit', 'Segoe UI', sans-serif;
+    font-size: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.04);
+    padding: 2px 8px;
+}
+QStatusBar::item { border: none; }
+
+/* ── Scroll Areas ── */
+QScrollArea {
+    background: transparent;
+    border: none;
+}
+
+QWidget#dashboardContainer {
+    background: transparent;
+}
+
+/* ── Tooltips ── */
+QToolTip {
+    background-color: rgba(15, 23, 42, 0.95);
+    color: #f1f5f9;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 6px;
+    padding: 5px 8px;
+    font-family: 'Outfit', 'Segoe UI', sans-serif;
+    font-size: 11px;
+}
+
+/* ── Vertical Scrollbar ── */
+QScrollBar:vertical {
+    border: none;
+    background: transparent;
+    width: 5px;
+    margin: 2px 0;
+    border-radius: 2px;
+}
+QScrollBar::handle:vertical {
+    background: rgba(255, 255, 255, 0.08);
+    min-height: 30px;
+    border-radius: 2px;
+}
+QScrollBar::handle:vertical:hover {
+    background: rgba(56, 189, 248, 0.3);
+}
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    border: none;
+    background: none;
+    height: 0px;
+}
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical {
+    background: none;
+}
+
+/* ── Horizontal Scrollbar ── */
+QScrollBar:horizontal {
+    border: none;
+    background: transparent;
+    height: 5px;
+    margin: 0 2px;
+    border-radius: 2px;
+}
+QScrollBar::handle:horizontal {
+    background: rgba(255, 255, 255, 0.08);
+    min-width: 30px;
+    border-radius: 2px;
+}
+QScrollBar::handle:horizontal:hover {
+    background: rgba(56, 189, 248, 0.3);
+}
+QScrollBar::add-line:horizontal,
+QScrollBar::sub-line:horizontal {
+    border: none;
+    background: none;
+    width: 0px;
+}
+QScrollBar::add-page:horizontal,
+QScrollBar::sub-page:horizontal {
+    background: none;
+}

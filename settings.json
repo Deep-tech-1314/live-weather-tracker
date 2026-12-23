@@ -1,0 +1,29 @@
+{
+    "active_city": {
+        "name": "Indian Ocean",
+        "lat": -12.57483356390979,
+        "lon": 84.77254228768217,
+        "country": ""
+    },
+    "favorites": [
+        {
+            "name": "London",
+            "lat": 51.5074,
+            "lon": -0.1278,
+            "country": "United Kingdom"
+        },
+        {
+            "name": "New York",
+            "lat": 40.7128,
+            "lon": -74.006,
+            "country": "United States"
+        },
+        {
+            "name": "Sydney",
+            "lat": -33.8688,
+            "lon": 151.2093,
+            "country": "Australia"
+        }
+    ],
+    "is_fahrenheit": false
+}
