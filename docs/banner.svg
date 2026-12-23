@@ -115,7 +115,7 @@
     <!-- Title & Subtitle -->
     <text x="172" y="138" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="-1.2" fill="url(#titleGrad)">AeroTrack</text>
     <text x="78" y="204" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#e2e8f0">Live Weather Tracker, Interactive Maps &amp; Historical Trends</text>
-    <text x="78" y="236" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#94a3b8">Real-time global weather &bull; 24-hour &amp; 10-day forecasts &bull; 30-day SVG analytics &bull; Web + PyQt6 Desktop</text>
+    <text x="78" y="236" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#94a3b8">Real-time global weather • 24-hour &amp; 10-day forecasts • 30-day SVG analytics • Web + PyQt6 Desktop</text>
 
     <!-- Glass Pill Tags -->
     <g transform="translate(78, 258)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12" font-weight="600">
